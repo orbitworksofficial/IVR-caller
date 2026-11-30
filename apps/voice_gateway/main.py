@@ -23,7 +23,10 @@ import logging
 import os
 from typing import Dict, Optional
 
+from dotenv import load_dotenv
 from fastapi import FastAPI, Header, HTTPException, Request, WebSocket
+
+load_dotenv()
 from fastapi.responses import Response
 from pydantic import BaseModel
 
